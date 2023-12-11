@@ -6,6 +6,7 @@ Este Wiki documenta o projeto de simulação de rede realizado como parte da dis
 Configuração do ambiente
 
 Windows
+
 Para instalar o Packet Tracer no Windows, siga estas etapas:
 
 Acesse o site do Cisco Networking Academy e faça login ou crie uma conta.
