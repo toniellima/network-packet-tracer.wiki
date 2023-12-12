@@ -17,7 +17,7 @@ PERIODO: **6º**
 Este Wiki documenta o projeto de simulação de rede realizado como parte da disciplina de Redes de Computadores I do curso de Ciência da Computação.
  O projeto.
 
- foi produzido pela aluna Lailla Galeno da Silva sob a orientação do professor [Paulo Henrique Barbosa](https://github.com/agenteph), tendo como objetivo proporcionar uma experiência prática na configuração e gerenciamento de uma rede de computadores.
+ foi produzido pela aluna TONIEL lIMA  COM a orientação do professor [Paulo Henrique Barbosa](https://github.com/agenteph), tendo como objetivo proporcionar uma experiência prática na configuração e gerenciamento de uma rede de computadores.
 
  Utilizando o software Packet Tracer, uma ferramenta de simulação de redes de computadores que permite aos usuários criar e visualizar redes virtuais.
 
